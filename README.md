@@ -1,10 +1,9 @@
 <div align="center">
 
 # Hi, I'm Akash Misra 👋
-### Associate Data Scientist | Computational Data Analytics & Full-Stack AI
+### Associate Data Scientist | Computational Data Analytics & Machine Learning Engineer
 
 [![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Location](https://shields.io)](#)
 
 </div>
 
