@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi, I'm Akash Misra 👋
-### Associate Data Scientist | Computational Data Analytics & Machine Learning Engineer
+### Data Scientist | Aspiring Machine Learning Engineer
 
 [![LinkedIn](https://shields.io)](https://linkedin.com)
 
